@@ -1,0 +1,197 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Mirkojax Money Maker//Amazon Campaigns//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Amazon Campaigns
+X-WR-TIMEZONE:America/New_York
+REFRESH-INTERVAL;VALUE=DURATION:PT1H
+X-PUBLISHED-TTL:PT1H
+BEGIN:VEVENT
+UID:B0HF4LTYH9@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261209T143700Z
+DTEND:20261209T145200Z
+SUMMARY:Goes live: Pemoon – Smart 4K Projector [Bundled with Google TV 
+ Stick] with WiFi 
+DESCRIPTION:15% CC · 165 places left · ASIN B0HF4LTYH9\nProduct: https:
+ //www.amazon.com/dp/B0HF4LTYH9
+URL:https://www.amazon.com/dp/B0HF4LTYH9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Pemoon – Smart 4K Projector [Bundled w
+ ith Google TV Stick] with WiFi 
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0HKF7GFRP@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261210T021000Z
+DTEND:20261210T022500Z
+SUMMARY:Goes live: Lune cle – Reindeer Sleigh Candle Holder\, 4 Glass C
+ ups\, Antique Gold-To
+DESCRIPTION:20% CC · 693 places left · ASIN B0HKF7GFRP\nProduct: https:
+ //www.amazon.com/dp/B0HKF7GFRP
+URL:https://www.amazon.com/dp/B0HKF7GFRP
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Lune cle – Reindeer Sleigh Candle Hold
+ er\, 4 Glass Cups\, Antique Gold-To
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0H74RZTM9@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261210T063500Z
+DTEND:20261210T065000Z
+SUMMARY:Goes live: SundpeyPRO – Brushless Cordless Car Buffer Polisher 
+ - SundpeyPRO 6 Inch R
+DESCRIPTION:10% CC · 785 places left · ASIN B0H74RZTM9\nProduct: https:
+ //www.amazon.com/dp/B0H74RZTM9
+URL:https://www.amazon.com/dp/B0H74RZTM9
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: SundpeyPRO – Brushless Cordless Car Bu
+ ffer Polisher - SundpeyPRO 6 Inch R
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0H98YHWGN@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261210T092400Z
+DTEND:20261210T093900Z
+SUMMARY:Goes live: Riseon – Tower Heaters for Indoor Use\, 750w / 1500w
+  Electric Heater F
+DESCRIPTION:10% CC · 775 places left · ASIN B0H98YHWGN\nProduct: https:
+ //www.amazon.com/dp/B0H98YHWGN
+URL:https://www.amazon.com/dp/B0H98YHWGN
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Riseon – Tower Heaters for Indoor Use\
+ , 750w / 1500w Electric Heater F
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0GXDW4WHH@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261211T071800Z
+DTEND:20261211T073300Z
+SUMMARY:Goes live: WOLFBOX – WOLFBOX MF400 Electric Air Duster\, Handhe
+ ld Turbo Jet Blower
+DESCRIPTION:15% CC · 613 places left · ASIN B0GXDW4WHH\nProduct: https:
+ //www.amazon.com/dp/B0GXDW4WHH
+URL:https://www.amazon.com/dp/B0GXDW4WHH
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: WOLFBOX – WOLFBOX MF400 Electric Air D
+ uster\, Handheld Turbo Jet Blower
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B07ZL35661@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261211T173100Z
+DTEND:20261211T174600Z
+SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
+ olyte Powder Drink Mix\, 90-Se
+DESCRIPTION:10% CC · 1772 places left · ASIN B07ZL35661\nProduct: https
+ ://www.amazon.com/dp/B07ZL35661
+URL:https://www.amazon.com/dp/B07ZL35661
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Ultima Replenisher – Ultima Replenishe
+ r Daily Electrolyte Powder Drink Mix\, 90-Se
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B07MP1JB2Z@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261212T111200Z
+DTEND:20261212T112700Z
+SUMMARY:Goes live: LEXIVON – LEXIVON 2 in 1 Digital Laser Tape Measure 
+ | 130ft/40m Laser 
+DESCRIPTION:10% CC · 612 places left · ASIN B07MP1JB2Z\nProduct: https:
+ //www.amazon.com/dp/B07MP1JB2Z
+URL:https://www.amazon.com/dp/B07MP1JB2Z
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: LEXIVON – LEXIVON 2 in 1 Digital Laser
+  Tape Measure | 130ft/40m Laser 
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0HKJTT9DS@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261216T023600Z
+DTEND:20261216T025100Z
+SUMMARY:Goes live: DECOSURE – Wireless HDMI Transmitter and Receiver 32
+ 8FT Plug and Play N
+DESCRIPTION:10% CC · 410 places left · ASIN B0HKJTT9DS\nProduct: https:
+ //www.amazon.com/dp/B0HKJTT9DS
+URL:https://www.amazon.com/dp/B0HKJTT9DS
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: DECOSURE – Wireless HDMI Transmitter a
+ nd Receiver 328FT Plug and Play N
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0B5ZLFQC6@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261213T025600Z
+DTEND:20261213T031100Z
+SUMMARY:Goes live: Outdoor Ventures – Outdoor Ventures Men's Rain Jacke
+ t Waterproof Lightweight Pa
+DESCRIPTION:10% CC · 707 places left · ASIN B0B5ZLFQC6\nProduct: https:
+ //www.amazon.com/dp/B0B5ZLFQC6
+URL:https://www.amazon.com/dp/B0B5ZLFQC6
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Outdoor Ventures – Outdoor Ventures Me
+ n's Rain Jacket Waterproof Lightweight Pa
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0B21FTFGS@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261213T035400Z
+DTEND:20261213T040900Z
+SUMMARY:Goes live: 33\,000ft – 33\,000ft Men's Packable Rain Jacket Lig
+ htweight Waterproof G
+DESCRIPTION:10% CC · 705 places left · ASIN B0B21FTFGS\nProduct: https:
+ //www.amazon.com/dp/B0B21FTFGS
+URL:https://www.amazon.com/dp/B0B21FTFGS
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: 33\,000ft – 33\,000ft Men's Packable R
+ ain Jacket Lightweight Waterproof G
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0763RMV58@mirkojax-campaigns
+DTSTAMP:20261209T140411Z
+DTSTART:20261215T000000Z
+DTEND:20261215T001500Z
+SUMMARY:Goes live: VIVO – VIVO Ergonomic Height Adjustable Foot Rest Pl
+ atform
+DESCRIPTION:15% CC · 175 places left · ASIN B0763RMV58\nProduct: https:
+ //www.amazon.com/dp/B0763RMV58
+URL:https://www.amazon.com/dp/B0763RMV58
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: VIVO – VIVO Ergonomic Height Adjustabl
+ e Foot Rest Platform
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+END:VCALENDAR
