@@ -8,25 +8,25 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
-DTSTART:20261211T173100Z
-DTEND:20261211T174600Z
-SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
- olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 1762 places left · ASIN B07ZL35661\nProduct: https
- ://www.amazon.com/dp/B07ZL35661
-URL:https://www.amazon.com/dp/B07ZL35661
+UID:B0D72CM4TV@mirkojax-campaigns
+DTSTAMP:20261212T123151Z
+DTSTART:20261214T042500Z
+DTEND:20261214T044000Z
+SUMMARY:Goes live: URJD – 100W GaN Universal Travel Adapter\, 5 USB C/A
+  Ports + 2500W A
+DESCRIPTION:20% CC · 767 places left · ASIN B0D72CM4TV\nProduct: https:
+ //www.amazon.com/dp/B0D72CM4TV
+URL:https://www.amazon.com/dp/B0D72CM4TV
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Ultima Replenisher – Ultima Replenishe
- r Daily Electrolyte Powder Drink Mix\, 90-Se
+DESCRIPTION:In 5 min: Goes live: URJD – 100W GaN Universal Travel Adapt
+ er\, 5 USB C/A Ports + 2500W A
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H2VTPNJZ@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261215T064300Z
 DTEND:20261215T065800Z
 SUMMARY:Goes live: Buabock – Heated Gloves for Men Women\, Rechargeable
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HKJTT9DS@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261216T023600Z
 DTEND:20261216T025100Z
 SUMMARY:Goes live: DECOSURE – Wireless HDMI Transmitter and Receiver 32
@@ -59,30 +59,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0H9S32MMK@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
-DTSTART:20261212T065900Z
-DTEND:20261212T071400Z
-SUMMARY:Goes live: HOPERAN – Camping Chair 500lb Oversized Folding Lawn
-  Chair for Outside
-DESCRIPTION:10% CC · 714 places left · ASIN B0H9S32MMK\nProduct: https:
- //www.amazon.com/dp/B0H9S32MMK
-URL:https://www.amazon.com/dp/B0H9S32MMK
+UID:B0DCVM65FT@mirkojax-campaigns
+DTSTAMP:20261212T123151Z
+DTSTART:20261219T070500Z
+DTEND:20261219T072000Z
+SUMMARY:Goes live: Rasonic – Rasonic Retro Electric Kettle Stainless St
+ eel\, 1.8L Tea Wate
+DESCRIPTION:10% CC · 500 places left · ASIN B0DCVM65FT\nProduct: https:
+ //www.amazon.com/dp/B0DCVM65FT
+URL:https://www.amazon.com/dp/B0DCVM65FT
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: HOPERAN – Camping Chair 500lb Oversize
- d Folding Lawn Chair for Outside
+DESCRIPTION:In 5 min: Goes live: Rasonic – Rasonic Retro Electric Kettl
+ e Stainless Steel\, 1.8L Tea Wate
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0B5ZLFQC6@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261213T025600Z
 DTEND:20261213T031100Z
 SUMMARY:Goes live: Outdoor Ventures – Outdoor Ventures Men's Rain Jacke
  t Waterproof Lightweight Pa
-DESCRIPTION:10% CC · 706 places left · ASIN B0B5ZLFQC6\nProduct: https:
+DESCRIPTION:10% CC · 705 places left · ASIN B0B5ZLFQC6\nProduct: https:
  //www.amazon.com/dp/B0B5ZLFQC6
 URL:https://www.amazon.com/dp/B0B5ZLFQC6
 BEGIN:VALARM
@@ -94,12 +94,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0B21FTFGS@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261213T035400Z
 DTEND:20261213T040900Z
 SUMMARY:Goes live: 33\,000ft – 33\,000ft Men's Packable Rain Jacket Lig
  htweight Waterproof G
-DESCRIPTION:10% CC · 703 places left · ASIN B0B21FTFGS\nProduct: https:
+DESCRIPTION:10% CC · 701 places left · ASIN B0B21FTFGS\nProduct: https:
  //www.amazon.com/dp/B0B21FTFGS
 URL:https://www.amazon.com/dp/B0B21FTFGS
 BEGIN:VALARM
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0763RMV58@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261215T000000Z
 DTEND:20261215T001500Z
 SUMMARY:Goes live: VIVO – VIVO Ergonomic Height Adjustable Foot Rest Pl
@@ -128,12 +128,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HTTST4KM@mirkojax-campaigns
-DTSTAMP:20261211T123143Z
+DTSTAMP:20261212T123151Z
 DTSTART:20261215T020500Z
 DTEND:20261215T022000Z
 SUMMARY:Goes live: Anweller – Anweller Binoculars with Camera\, 12x32 H
  igh Powered Compact 
-DESCRIPTION:12% CC · 785 places left · ASIN B0HTTST4KM\nProduct: https:
+DESCRIPTION:12% CC · 784 places left · ASIN B0HTTST4KM\nProduct: https:
  //www.amazon.com/dp/B0HTTST4KM
 URL:https://www.amazon.com/dp/B0HTTST4KM
 BEGIN:VALARM
