@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:B0D72CM4TV@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
+DTSTAMP:20261213T123154Z
 DTSTART:20261214T042500Z
 DTEND:20261214T044000Z
 SUMMARY:Goes live: URJD – 100W GaN Universal Travel Adapter\, 5 USB C/A
@@ -26,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H2VTPNJZ@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
+DTSTAMP:20261213T123154Z
 DTSTART:20261215T064300Z
 DTEND:20261215T065800Z
 SUMMARY:Goes live: Buabock – Heated Gloves for Men Women\, Rechargeable
@@ -43,7 +43,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HKJTT9DS@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
+DTSTAMP:20261213T123154Z
 DTSTART:20261216T023600Z
 DTEND:20261216T025100Z
 SUMMARY:Goes live: DECOSURE – Wireless HDMI Transmitter and Receiver 32
@@ -60,13 +60,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0DCVM65FT@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
+DTSTAMP:20261213T123154Z
 DTSTART:20261219T070500Z
 DTEND:20261219T072000Z
 SUMMARY:Goes live: Rasonic – Rasonic Retro Electric Kettle Stainless St
  eel\, 1.8L Tea Wate
-DESCRIPTION:10% CC · 500 places left · ASIN B0DCVM65FT\nProduct: https:
- //www.amazon.com/dp/B0DCVM65FT
+DESCRIPTION:10% CC · 42 places left · ASIN B0DCVM65FT\nProduct: https:/
+ /www.amazon.com/dp/B0DCVM65FT
 URL:https://www.amazon.com/dp/B0DCVM65FT
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -76,42 +76,8 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0B5ZLFQC6@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
-DTSTART:20261213T025600Z
-DTEND:20261213T031100Z
-SUMMARY:Goes live: Outdoor Ventures – Outdoor Ventures Men's Rain Jacke
- t Waterproof Lightweight Pa
-DESCRIPTION:10% CC · 705 places left · ASIN B0B5ZLFQC6\nProduct: https:
- //www.amazon.com/dp/B0B5ZLFQC6
-URL:https://www.amazon.com/dp/B0B5ZLFQC6
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Outdoor Ventures – Outdoor Ventures Me
- n's Rain Jacket Waterproof Lightweight Pa
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0B21FTFGS@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
-DTSTART:20261213T035400Z
-DTEND:20261213T040900Z
-SUMMARY:Goes live: 33\,000ft – 33\,000ft Men's Packable Rain Jacket Lig
- htweight Waterproof G
-DESCRIPTION:10% CC · 701 places left · ASIN B0B21FTFGS\nProduct: https:
- //www.amazon.com/dp/B0B21FTFGS
-URL:https://www.amazon.com/dp/B0B21FTFGS
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: 33\,000ft – 33\,000ft Men's Packable R
- ain Jacket Lightweight Waterproof G
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0763RMV58@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
+DTSTAMP:20261213T123154Z
 DTSTART:20261215T000000Z
 DTEND:20261215T001500Z
 SUMMARY:Goes live: VIVO – VIVO Ergonomic Height Adjustable Foot Rest Pl
@@ -127,19 +93,19 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0HTTST4KM@mirkojax-campaigns
-DTSTAMP:20261212T123151Z
-DTSTART:20261215T020500Z
-DTEND:20261215T022000Z
-SUMMARY:Goes live: Anweller – Anweller Binoculars with Camera\, 12x32 H
- igh Powered Compact 
-DESCRIPTION:12% CC · 784 places left · ASIN B0HTTST4KM\nProduct: https:
- //www.amazon.com/dp/B0HTTST4KM
-URL:https://www.amazon.com/dp/B0HTTST4KM
+UID:B0H5CGMGRH@mirkojax-campaigns
+DTSTAMP:20261213T123154Z
+DTSTART:20261218T143700Z
+DTEND:20261218T145200Z
+SUMMARY:Goes live: HapAttend – Time Clocks for Employees Small Business
+  Automatic Calculate
+DESCRIPTION:10% CC · 20 places left · ASIN B0H5CGMGRH\nProduct: https:/
+ /www.amazon.com/dp/B0H5CGMGRH
+URL:https://www.amazon.com/dp/B0H5CGMGRH
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Anweller – Anweller Binoculars with Ca
- mera\, 12x32 High Powered Compact 
+DESCRIPTION:In 5 min: Goes live: HapAttend – Time Clocks for Employees 
+ Small Business Automatic Calculate
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
