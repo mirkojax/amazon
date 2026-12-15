@@ -8,25 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0H2VTPNJZ@mirkojax-campaigns
-DTSTAMP:20261214T123151Z
-DTSTART:20261215T064300Z
-DTEND:20261215T065800Z
-SUMMARY:Goes live: Buabock – Heated Gloves for Men Women\, Rechargeable
-  Battery Electric H
-DESCRIPTION:15% CC · 0 places left · ASIN B0H2VTPNJZ\nProduct: https://
- www.amazon.com/dp/B0H2VTPNJZ
-URL:https://www.amazon.com/dp/B0H2VTPNJZ
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Buabock – Heated Gloves for Men Women\
- , Rechargeable Battery Electric H
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0HKJTT9DS@mirkojax-campaigns
-DTSTAMP:20261214T123151Z
+DTSTAMP:20261215T123139Z
 DTSTART:20261216T023600Z
 DTEND:20261216T025100Z
 SUMMARY:Goes live: DECOSURE – Wireless HDMI Transmitter and Receiver 32
@@ -43,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0DCVM65FT@mirkojax-campaigns
-DTSTAMP:20261214T123151Z
+DTSTAMP:20261215T123139Z
 DTSTART:20261219T070500Z
 DTEND:20261219T072000Z
 SUMMARY:Goes live: Rasonic – Rasonic Retro Electric Kettle Stainless St
@@ -59,25 +42,42 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0763RMV58@mirkojax-campaigns
-DTSTAMP:20261214T123151Z
-DTSTART:20261215T000000Z
-DTEND:20261215T001500Z
-SUMMARY:Goes live: VIVO – VIVO Ergonomic Height Adjustable Foot Rest Pl
- atform
-DESCRIPTION:15% CC · 0 places left · ASIN B0763RMV58\nProduct: https://
- www.amazon.com/dp/B0763RMV58
-URL:https://www.amazon.com/dp/B0763RMV58
+UID:B0H2VTPNJZ@mirkojax-campaigns
+DTSTAMP:20261215T123139Z
+DTSTART:20261222T034700Z
+DTEND:20261222T040200Z
+SUMMARY:Goes live: Buabock – Heated Gloves for Men Women\, Rechargeable
+  Battery Electric H
+DESCRIPTION:15% CC · 512 places left · ASIN B0H2VTPNJZ\nProduct: https:
+ //www.amazon.com/dp/B0H2VTPNJZ
+URL:https://www.amazon.com/dp/B0H2VTPNJZ
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: VIVO – VIVO Ergonomic Height Adjustabl
- e Foot Rest Platform
+DESCRIPTION:In 5 min: Goes live: Buabock – Heated Gloves for Men Women\
+ , Rechargeable Battery Electric H
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0HJV7DJB3@mirkojax-campaigns
+DTSTAMP:20261215T123139Z
+DTSTART:20261222T064500Z
+DTEND:20261222T070000Z
+SUMMARY:Goes live: Vimose – Desk Makeup Light\, CRI 98 Video Fill Light
+   for Makeup (1 Pa
+DESCRIPTION:15% CC · 786 places left · ASIN B0HJV7DJB3\nProduct: https:
+ //www.amazon.com/dp/B0HJV7DJB3
+URL:https://www.amazon.com/dp/B0HJV7DJB3
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Vimose – Desk Makeup Light\, CRI 98 Vi
+ deo Fill Light  for Makeup (1 Pa
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HFN6WR82@mirkojax-campaigns
-DTSTAMP:20261214T123151Z
+DTSTAMP:20261215T123139Z
 DTSTART:20261216T090100Z
 DTEND:20261216T091600Z
 SUMMARY:Goes live: Tuesnax – 141Pcs Fishing Backpack with Tackle Box\, 
@@ -89,6 +89,23 @@ BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:In 5 min: Goes live: Tuesnax – 141Pcs Fishing Backpack with
   Tackle Box\, Fishing Gifts for M
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0H8D17HTQ@mirkojax-campaigns
+DTSTAMP:20261215T123139Z
+DTSTART:20261222T070800Z
+DTEND:20261222T072300Z
+SUMMARY:Goes live: Daran – Portable Power Station 500W\, 288Wh LiFePO4 
+ Solar Generator w
+DESCRIPTION:10% CC · 767 places left · ASIN B0H8D17HTQ\nProduct: https:
+ //www.amazon.com/dp/B0H8D17HTQ
+URL:https://www.amazon.com/dp/B0H8D17HTQ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Daran – Portable Power Station 500W\, 
+ 288Wh LiFePO4 Solar Generator w
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
