@@ -8,25 +8,25 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0HKJTT9DS@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
-DTSTART:20261216T023600Z
-DTEND:20261216T025100Z
-SUMMARY:Goes live: DECOSURE – Wireless HDMI Transmitter and Receiver 32
- 8FT Plug and Play N
-DESCRIPTION:10% CC · 0 places left · ASIN B0HKJTT9DS\nProduct: https://
- www.amazon.com/dp/B0HKJTT9DS
-URL:https://www.amazon.com/dp/B0HKJTT9DS
+UID:B0GX9V33BG@mirkojax-campaigns
+DTSTAMP:20261216T123144Z
+DTSTART:20261218T073000Z
+DTEND:20261218T074500Z
+SUMMARY:Goes live: KIDISLE – KIDISLE Conical Burr Coffee Grinder Electr
+ ic\, 51 Settings\, S
+DESCRIPTION:10% CC · 751 places left · ASIN B0GX9V33BG\nProduct: https:
+ //www.amazon.com/dp/B0GX9V33BG
+URL:https://www.amazon.com/dp/B0GX9V33BG
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: DECOSURE – Wireless HDMI Transmitter a
- nd Receiver 328FT Plug and Play N
+DESCRIPTION:In 5 min: Goes live: KIDISLE – KIDISLE Conical Burr Coffee 
+ Grinder Electric\, 51 Settings\, S
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0DCVM65FT@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
+DTSTAMP:20261216T123144Z
 DTSTART:20261219T070500Z
 DTEND:20261219T072000Z
 SUMMARY:Goes live: Rasonic – Rasonic Retro Electric Kettle Stainless St
@@ -43,13 +43,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H2VTPNJZ@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
+DTSTAMP:20261216T123144Z
 DTSTART:20261222T034700Z
 DTEND:20261222T040200Z
 SUMMARY:Goes live: Buabock – Heated Gloves for Men Women\, Rechargeable
   Battery Electric H
-DESCRIPTION:15% CC · 512 places left · ASIN B0H2VTPNJZ\nProduct: https:
- //www.amazon.com/dp/B0H2VTPNJZ
+DESCRIPTION:15% CC · 0 places left · ASIN B0H2VTPNJZ\nProduct: https://
+ www.amazon.com/dp/B0H2VTPNJZ
 URL:https://www.amazon.com/dp/B0H2VTPNJZ
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -60,12 +60,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HJV7DJB3@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
+DTSTAMP:20261216T123144Z
 DTSTART:20261222T064500Z
 DTEND:20261222T070000Z
 SUMMARY:Goes live: Vimose – Desk Makeup Light\, CRI 98 Video Fill Light
    for Makeup (1 Pa
-DESCRIPTION:15% CC · 786 places left · ASIN B0HJV7DJB3\nProduct: https:
+DESCRIPTION:15% CC · 749 places left · ASIN B0HJV7DJB3\nProduct: https:
  //www.amazon.com/dp/B0HJV7DJB3
 URL:https://www.amazon.com/dp/B0HJV7DJB3
 BEGIN:VALARM
@@ -76,30 +76,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0HFN6WR82@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
-DTSTART:20261216T090100Z
-DTEND:20261216T091600Z
-SUMMARY:Goes live: Tuesnax – 141Pcs Fishing Backpack with Tackle Box\, 
- Fishing Gifts for M
-DESCRIPTION:10% CC · 788 places left · ASIN B0HFN6WR82\nProduct: https:
- //www.amazon.com/dp/B0HFN6WR82
-URL:https://www.amazon.com/dp/B0HFN6WR82
+UID:B0D6W2SNTK@mirkojax-campaigns
+DTSTAMP:20261216T123144Z
+DTSTART:20261218T065600Z
+DTEND:20261218T071100Z
+SUMMARY:Goes live: PBPHX – 21000Lumen LED Work Lights with Stand - 3 He
+ ad Portable Work
+DESCRIPTION:15% CC · 795 places left · ASIN B0D6W2SNTK\nProduct: https:
+ //www.amazon.com/dp/B0D6W2SNTK
+URL:https://www.amazon.com/dp/B0D6W2SNTK
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Tuesnax – 141Pcs Fishing Backpack with
-  Tackle Box\, Fishing Gifts for M
+DESCRIPTION:In 5 min: Goes live: PBPHX – 21000Lumen LED Work Lights wit
+ h Stand - 3 Head Portable Work
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H8D17HTQ@mirkojax-campaigns
-DTSTAMP:20261215T123139Z
+DTSTAMP:20261216T123144Z
 DTSTART:20261222T070800Z
 DTEND:20261222T072300Z
 SUMMARY:Goes live: Daran – Portable Power Station 500W\, 288Wh LiFePO4 
  Solar Generator w
-DESCRIPTION:10% CC · 767 places left · ASIN B0H8D17HTQ\nProduct: https:
+DESCRIPTION:10% CC · 705 places left · ASIN B0H8D17HTQ\nProduct: https:
  //www.amazon.com/dp/B0H8D17HTQ
 URL:https://www.amazon.com/dp/B0H8D17HTQ
 BEGIN:VALARM
