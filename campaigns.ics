@@ -8,47 +8,13 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0DCVM65FT@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
-DTSTART:20261219T070500Z
-DTEND:20261219T072000Z
-SUMMARY:Goes live: Rasonic – Rasonic Retro Electric Kettle Stainless St
- eel\, 1.8L Tea Wate
-DESCRIPTION:10% CC · 0 places left · ASIN B0DCVM65FT\nProduct: https://
- www.amazon.com/dp/B0DCVM65FT
-URL:https://www.amazon.com/dp/B0DCVM65FT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Rasonic – Rasonic Retro Electric Kettl
- e Stainless Steel\, 1.8L Tea Wate
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B00LJKK13Q@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
-DTSTART:20261219T085700Z
-DTEND:20261219T091200Z
-SUMMARY:Goes live: S-ZONE – S-ZONE Duffle Bag for Travel Canvas Duffel 
- Bag Carry on Week
-DESCRIPTION:10% CC · 690 places left · ASIN B00LJKK13Q\nProduct: https:
- //www.amazon.com/dp/B00LJKK13Q
-URL:https://www.amazon.com/dp/B00LJKK13Q
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: S-ZONE – S-ZONE Duffle Bag for Travel 
- Canvas Duffel Bag Carry on Week
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0H5HXTTVS@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261220T083500Z
 DTEND:20261220T085000Z
 SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Colorblock Trucker Hat M
  esh Back Baseball Cap
-DESCRIPTION:15% CC · 444 places left · ASIN B0H5HXTTVS\nProduct: https:
+DESCRIPTION:15% CC · 437 places left · ASIN B0H5HXTTVS\nProduct: https:
  //www.amazon.com/dp/B0H5HXTTVS
 URL:https://www.amazon.com/dp/B0H5HXTTVS
 BEGIN:VALARM
@@ -59,13 +25,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0HPCFBXQ8@mirkojax-campaigns
+DTSTAMP:20261219T123139Z
+DTSTART:20261220T134800Z
+DTEND:20261220T140300Z
+SUMMARY:Goes live: Benicefun – Carbon Infrared Patio Heater\, Silent Wa
+ ll Mounted Indoor/Out
+DESCRIPTION:10% CC · 797 places left · ASIN B0HPCFBXQ8\nProduct: https:
+ //www.amazon.com/dp/B0HPCFBXQ8
+URL:https://www.amazon.com/dp/B0HPCFBXQ8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Benicefun – Carbon Infrared Patio Heat
+ er\, Silent Wall Mounted Indoor/Out
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HJV7DJB3@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261222T064500Z
 DTEND:20261222T070000Z
 SUMMARY:Goes live: Vimose – Desk Makeup Light\, CRI 98 Video Fill Light
    for Makeup (1 Pa
-DESCRIPTION:15% CC · 743 places left · ASIN B0HJV7DJB3\nProduct: https:
+DESCRIPTION:15% CC · 741 places left · ASIN B0HJV7DJB3\nProduct: https:
  //www.amazon.com/dp/B0HJV7DJB3
 URL:https://www.amazon.com/dp/B0HJV7DJB3
 BEGIN:VALARM
@@ -76,13 +59,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0H9978X2J@mirkojax-campaigns
+DTSTAMP:20261219T123139Z
+DTSTART:20261223T043300Z
+DTEND:20261223T044800Z
+SUMMARY:Goes live: OTTOCAST – OTTOCAST Mini Slim 2027 Wireless CarPlay 
+ & Android Auto Adap
+DESCRIPTION:15% CC · 733 places left · ASIN B0H9978X2J\nProduct: https:
+ //www.amazon.com/dp/B0H9978X2J
+URL:https://www.amazon.com/dp/B0H9978X2J
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: OTTOCAST – OTTOCAST Mini Slim 2027 Wir
+ eless CarPlay & Android Auto Adap
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HBWY8H9L@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261223T064800Z
 DTEND:20261223T070300Z
 SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Men's Cardigan Sweater C
  able Knit Double Zip Up
-DESCRIPTION:10% CC · 492 places left · ASIN B0HBWY8H9L\nProduct: https:
+DESCRIPTION:10% CC · 483 places left · ASIN B0HBWY8H9L\nProduct: https:
  //www.amazon.com/dp/B0HBWY8H9L
 URL:https://www.amazon.com/dp/B0HBWY8H9L
 BEGIN:VALARM
@@ -94,12 +94,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HJ8LMD1C@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261223T094800Z
 DTEND:20261223T100300Z
 SUMMARY:Goes live: Mirdred – Milk Frother\, 240ml Milk Steamer\, Hot & 
  Cold Foam Maker\, Cof
-DESCRIPTION:10% CC · 772 places left · ASIN B0HJ8LMD1C\nProduct: https:
+DESCRIPTION:10% CC · 767 places left · ASIN B0HJ8LMD1C\nProduct: https:
  //www.amazon.com/dp/B0HJ8LMD1C
 URL:https://www.amazon.com/dp/B0HJ8LMD1C
 BEGIN:VALARM
@@ -111,7 +111,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HMKR1T45@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261224T023700Z
 DTEND:20261224T025200Z
 SUMMARY:Goes live: POLETIGER – PT01 Electric Dirt Bike\, 3600W Peak 45M
@@ -127,13 +127,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0HDZ8CRNG@mirkojax-campaigns
+DTSTAMP:20261219T123139Z
+DTSTART:20261224T054300Z
+DTEND:20261224T055800Z
+SUMMARY:Goes live: FZF – FZF Warming Mat for Food\, Extra Large 48"x15"
+  Electric Warmi
+DESCRIPTION:10% CC · 0 places left · ASIN B0HDZ8CRNG\nProduct: https://
+ www.amazon.com/dp/B0HDZ8CRNG
+URL:https://www.amazon.com/dp/B0HDZ8CRNG
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: FZF – FZF Warming Mat for Food\, Extra
+  Large 48"x15" Electric Warmi
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HNZ7N1VH@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261224T071700Z
 DTEND:20261224T073200Z
 SUMMARY:Goes live: Zewdov – 1200LM Super Bright Bike Lights for Night R
  idng\, 5-11H Long 
-DESCRIPTION:20% CC · 767 places left · ASIN B0HNZ7N1VH\nProduct: https:
+DESCRIPTION:20% CC · 765 places left · ASIN B0HNZ7N1VH\nProduct: https:
  //www.amazon.com/dp/B0HNZ7N1VH
 URL:https://www.amazon.com/dp/B0HNZ7N1VH
 BEGIN:VALARM
@@ -145,13 +162,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HJV2M4GF@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261225T021300Z
 DTEND:20261225T022800Z
 SUMMARY:Goes live: Wapina – 16" Laptop Screen Extender\, 1200P FHD+ 16:
  10 Portable Triple
-DESCRIPTION:10% CC · 467 places left · ASIN B0HJV2M4GF\nProduct: https:
- //www.amazon.com/dp/B0HJV2M4GF
+DESCRIPTION:10% CC · 0 places left · ASIN B0HJV2M4GF\nProduct: https://
+ www.amazon.com/dp/B0HJV2M4GF
 URL:https://www.amazon.com/dp/B0HJV2M4GF
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -161,30 +178,13 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0FCWXRGR3@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
-DTSTART:20261219T071800Z
-DTEND:20261219T073300Z
-SUMMARY:Goes live: OLEVS – OLEVS Skeleton Watches for Men Automatic Ori
- ginal Imported M
-DESCRIPTION:10% CC · 675 places left · ASIN B0FCWXRGR3\nProduct: https:
- //www.amazon.com/dp/B0FCWXRGR3
-URL:https://www.amazon.com/dp/B0FCWXRGR3
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: OLEVS – OLEVS Skeleton Watches for Men
-  Automatic Original Imported M
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0H8D17HTQ@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20261222T070800Z
 DTEND:20261222T072300Z
 SUMMARY:Goes live: Daran – Portable Power Station 500W\, 288Wh LiFePO4 
  Solar Generator w
-DESCRIPTION:10% CC · 691 places left · ASIN B0H8D17HTQ\nProduct: https:
+DESCRIPTION:10% CC · 689 places left · ASIN B0H8D17HTQ\nProduct: https:
  //www.amazon.com/dp/B0H8D17HTQ
 URL:https://www.amazon.com/dp/B0H8D17HTQ
 BEGIN:VALARM
@@ -195,13 +195,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B07V2919RV@mirkojax-campaigns
+DTSTAMP:20261219T123139Z
+DTSTART:20261224T023900Z
+DTEND:20261224T025400Z
+SUMMARY:Goes live: GALAX PRO – GALAX PRO DC20V 4-1/2" Cordless Mini Cir
+ cular Saw with 2.0Ah
+DESCRIPTION:10% CC · 0 places left · ASIN B07V2919RV\nProduct: https://
+ www.amazon.com/dp/B07V2919RV
+URL:https://www.amazon.com/dp/B07V2919RV
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: GALAX PRO – GALAX PRO DC20V 4-1/2" Cor
+ dless Mini Circular Saw with 2.0Ah
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261218T123147Z
+DTSTAMP:20261219T123139Z
 DTSTART:20270101T080000Z
 DTEND:20270101T081500Z
 SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
  olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 1921 places left · ASIN B07ZL35661\nProduct: https
+DESCRIPTION:10% CC · 1860 places left · ASIN B07ZL35661\nProduct: https
  ://www.amazon.com/dp/B07ZL35661
 URL:https://www.amazon.com/dp/B07ZL35661
 BEGIN:VALARM
