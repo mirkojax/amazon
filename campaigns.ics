@@ -8,59 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0H9978X2J@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
-DTSTART:20261223T043300Z
-DTEND:20261223T044800Z
-SUMMARY:Goes live: OTTOCAST – OTTOCAST Mini Slim 2027 Wireless CarPlay 
- & Android Auto Adap
-DESCRIPTION:15% CC · 722 places left · ASIN B0H9978X2J\nProduct: https:
- //www.amazon.com/dp/B0H9978X2J
-URL:https://www.amazon.com/dp/B0H9978X2J
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: OTTOCAST – OTTOCAST Mini Slim 2027 Wir
- eless CarPlay & Android Auto Adap
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HBWY8H9L@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
-DTSTART:20261223T064800Z
-DTEND:20261223T070300Z
-SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Men's Cardigan Sweater C
- able Knit Double Zip Up
-DESCRIPTION:10% CC · 464 places left · ASIN B0HBWY8H9L\nProduct: https:
- //www.amazon.com/dp/B0HBWY8H9L
-URL:https://www.amazon.com/dp/B0HBWY8H9L
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Aelfric Eden – Aelfric Eden Men's Card
- igan Sweater Cable Knit Double Zip Up
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HJ8LMD1C@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
-DTSTART:20261223T094800Z
-DTEND:20261223T100300Z
-SUMMARY:Goes live: Mirdred – Milk Frother\, 240ml Milk Steamer\, Hot & 
- Cold Foam Maker\, Cof
-DESCRIPTION:10% CC · 767 places left · ASIN B0HJ8LMD1C\nProduct: https:
- //www.amazon.com/dp/B0HJ8LMD1C
-URL:https://www.amazon.com/dp/B0HJ8LMD1C
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Mirdred – Milk Frother\, 240ml Milk St
- eamer\, Hot & Cold Foam Maker\, Cof
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0HMKR1T45@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261224T023700Z
 DTEND:20261224T025200Z
 SUMMARY:Goes live: POLETIGER – PT01 Electric Dirt Bike for Teens/Adults
@@ -77,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HDZ8CRNG@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261224T054300Z
 DTEND:20261224T055800Z
 SUMMARY:Goes live: FZF – FZF Warming Mat for Food\, Extra Large 48"x15"
@@ -93,8 +42,25 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0GFSBRKY8@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261224T080000Z
+DTEND:20261224T081500Z
+SUMMARY:Goes live: UUMIAER – UUMIAER Mens Athletic Gym Shorts 7" Ultra-
+ light Quick Dry Wo
+DESCRIPTION:25% CC · 0 places left · ASIN B0GFSBRKY8\nProduct: https://
+ www.amazon.com/dp/B0GFSBRKY8
+URL:https://www.amazon.com/dp/B0GFSBRKY8
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: UUMIAER – UUMIAER Mens Athletic Gym Sh
+ orts 7" Ultra-light Quick Dry Wo
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HJV2M4GF@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261225T021300Z
 DTEND:20261225T022800Z
 SUMMARY:Goes live: Wapina – 16" Laptop Screen Extender\, 1200P FHD+ 16:
@@ -110,8 +76,59 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0HQ3PWBJL@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261226T032300Z
+DTEND:20261226T033800Z
+SUMMARY:Goes live: Layoeum – Titanium Cutting Boards for Kitchen\, Dish
+ washer Safe\, 24x 16
+DESCRIPTION:10% CC · 765 places left · ASIN B0HQ3PWBJL\nProduct: https:
+ //www.amazon.com/dp/B0HQ3PWBJL
+URL:https://www.amazon.com/dp/B0HQ3PWBJL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Layoeum – Titanium Cutting Boards for 
+ Kitchen\, Dishwasher Safe\, 24x 16
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B07LFGHF9K@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261226T060900Z
+DTEND:20261226T062400Z
+SUMMARY:Goes live: ATTCL – ATTCL Polarized Sunglasses Men Al-Mg Metal U
+ ltralight UV400 
+DESCRIPTION:20% CC · 775 places left · ASIN B07LFGHF9K\nProduct: https:
+ //www.amazon.com/dp/B07LFGHF9K
+URL:https://www.amazon.com/dp/B07LFGHF9K
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: ATTCL – ATTCL Polarized Sunglasses Men
+  Al-Mg Metal Ultralight UV400 
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0H5HXTTVS@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261226T064200Z
+DTEND:20261226T065700Z
+SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Colorblock Trucker Hat M
+ esh Back Baseball Cap
+DESCRIPTION:15% CC · 496 places left · ASIN B0H5HXTTVS\nProduct: https:
+ //www.amazon.com/dp/B0H5HXTTVS
+URL:https://www.amazon.com/dp/B0H5HXTTVS
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Aelfric Eden – Aelfric Eden Colorblock
+  Trucker Hat Mesh Back Baseball Cap
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B07V2919RV@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261224T023900Z
 DTEND:20261224T025400Z
 SUMMARY:Goes live: GALAX PRO – GALAX PRO DC20V 4-1/2" Cordless Mini Cir
@@ -128,7 +145,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H4R5X9VT@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261224T071900Z
 DTEND:20261224T073400Z
 SUMMARY:Goes live: HOU – HOU Ultra Mini Keyboard with Touchpad\, 2.4GHz
@@ -144,13 +161,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0FG7PCZKJ@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261224T073700Z
+DTEND:20261224T075200Z
+SUMMARY:Goes live: CAHAYA – CAHAYA Acoustic Guitar Beginner Set - 41" F
+ ull Size Spruce T
+DESCRIPTION:10% CC · 747 places left · ASIN B0FG7PCZKJ\nProduct: https:
+ //www.amazon.com/dp/B0FG7PCZKJ
+URL:https://www.amazon.com/dp/B0FG7PCZKJ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: CAHAYA – CAHAYA Acoustic Guitar Beginn
+ er Set - 41" Full Size Spruce T
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HVJYQY2T@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261225T032100Z
 DTEND:20261225T033600Z
 SUMMARY:Goes live: SWIPESMITH – 4Qt/40Kpa Canister Vacuum for Home\, Cl
  eaner with Floor Brush
-DESCRIPTION:10% CC · 778 places left · ASIN B0HVJYQY2T\nProduct: https:
+DESCRIPTION:10% CC · 776 places left · ASIN B0HVJYQY2T\nProduct: https:
  //www.amazon.com/dp/B0HVJYQY2T
 URL:https://www.amazon.com/dp/B0HVJYQY2T
 BEGIN:VALARM
@@ -162,12 +196,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HHMM5896@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20261225T073300Z
 DTEND:20261225T074800Z
 SUMMARY:Goes live: ADOREJOY – Oversized Tshirts for Men Short Sleeve Vi
  ntage Washed Basic 
-DESCRIPTION:12% CC · 731 places left · ASIN B0HHMM5896\nProduct: https:
+DESCRIPTION:12% CC · 727 places left · ASIN B0HHMM5896\nProduct: https:
  //www.amazon.com/dp/B0HHMM5896
 URL:https://www.amazon.com/dp/B0HHMM5896
 BEGIN:VALARM
@@ -178,47 +212,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0H9RZ7XTY@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
-DTSTART:20261227T072600Z
-DTEND:20261227T074100Z
-SUMMARY:Goes live: GBYTSD – Milk Frother\, 20.3 OZ Electric Milk Frothe
- r and Steamer\, Bla
-DESCRIPTION:12% CC · 0 places left · ASIN B0H9RZ7XTY\nProduct: https://
- www.amazon.com/dp/B0H9RZ7XTY
-URL:https://www.amazon.com/dp/B0H9RZ7XTY
+UID:B0HBWY8H9L@mirkojax-campaigns
+DTSTAMP:20261223T123159Z
+DTSTART:20261225T102400Z
+DTEND:20261225T103900Z
+SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Men's Cardigan Sweater C
+ able Knit Double Zip Up
+DESCRIPTION:10% CC · 477 places left · ASIN B0HBWY8H9L\nProduct: https:
+ //www.amazon.com/dp/B0HBWY8H9L
+URL:https://www.amazon.com/dp/B0HBWY8H9L
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: GBYTSD – Milk Frother\, 20.3 OZ Electr
- ic Milk Frother and Steamer\, Bla
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0H5HXTTVS@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
-DTSTART:20261226T064200Z
-DTEND:20261226T065700Z
-SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Colorblock Trucker Hat M
- esh Back Baseball Cap
-DESCRIPTION:15% CC · 521 places left · ASIN B0H5HXTTVS\nProduct: https:
- //www.amazon.com/dp/B0H5HXTTVS
-URL:https://www.amazon.com/dp/B0H5HXTTVS
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Aelfric Eden – Aelfric Eden Colorblock
-  Trucker Hat Mesh Back Baseball Cap
+DESCRIPTION:In 5 min: Goes live: Aelfric Eden – Aelfric Eden Men's Card
+ igan Sweater Cable Knit Double Zip Up
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261222T123148Z
+DTSTAMP:20261223T123159Z
 DTSTART:20270101T080000Z
 DTEND:20270101T081500Z
 SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
  olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 1824 places left · ASIN B07ZL35661\nProduct: https
+DESCRIPTION:10% CC · 1812 places left · ASIN B07ZL35661\nProduct: https
  ://www.amazon.com/dp/B07ZL35661
 URL:https://www.amazon.com/dp/B07ZL35661
 BEGIN:VALARM
