@@ -8,42 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0HJV2M4GF@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T021300Z
-DTEND:20261225T022800Z
-SUMMARY:Goes live: Wapina – 16" Laptop Screen Extender\, 1200P FHD+ 16:
- 10 Portable Triple
-DESCRIPTION:10% CC · 0 places left · ASIN B0HJV2M4GF\nProduct: https://
- www.amazon.com/dp/B0HJV2M4GF
-URL:https://www.amazon.com/dp/B0HJV2M4GF
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Wapina – 16" Laptop Screen Extender\, 
- 1200P FHD+ 16:10 Portable Triple
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HBWY8H9L@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T102400Z
-DTEND:20261225T103900Z
-SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Men's Cardigan Sweater C
- able Knit Double Zip Up
-DESCRIPTION:10% CC · 473 places left · ASIN B0HBWY8H9L\nProduct: https:
- //www.amazon.com/dp/B0HBWY8H9L
-URL:https://www.amazon.com/dp/B0HBWY8H9L
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Aelfric Eden – Aelfric Eden Men's Card
- igan Sweater Cable Knit Double Zip Up
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0HQ3PWBJL@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261226T032300Z
 DTEND:20261226T033800Z
 SUMMARY:Goes live: Layoeum – Titanium Cutting Boards for Kitchen\, Dish
@@ -60,7 +26,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B07LFGHF9K@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261226T060900Z
 DTEND:20261226T062400Z
 SUMMARY:Goes live: ATTCL – ATTCL Polarized Sunglasses Men Al-Mg Metal U
@@ -77,12 +43,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H5HXTTVS@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261226T064200Z
 DTEND:20261226T065700Z
 SUMMARY:Goes live: Aelfric Eden – Aelfric Eden Colorblock Trucker Hat M
  esh Back Baseball Cap
-DESCRIPTION:15% CC · 490 places left · ASIN B0H5HXTTVS\nProduct: https:
+DESCRIPTION:15% CC · 486 places left · ASIN B0H5HXTTVS\nProduct: https:
  //www.amazon.com/dp/B0H5HXTTVS
 URL:https://www.amazon.com/dp/B0H5HXTTVS
 BEGIN:VALARM
@@ -94,7 +60,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0GFSBRKY8@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261227T080000Z
 DTEND:20261227T081500Z
 SUMMARY:Goes live: UUMIAER – UUMIAER Mens Athletic Gym Shorts 7" Ultra-
@@ -110,13 +76,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0GWHFBSG1@mirkojax-campaigns
+DTSTAMP:20261225T123156Z
+DTSTART:20261229T034700Z
+DTEND:20261229T040200Z
+SUMMARY:Goes live: HOAYVKJ – WiFi Security Alarm System Kit-Wireless 12
+ 0db Loud Weatherpr
+DESCRIPTION:10% CC · 1 places left · ASIN B0GWHFBSG1\nProduct: https://
+ www.amazon.com/dp/B0GWHFBSG1
+URL:https://www.amazon.com/dp/B0GWHFBSG1
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: HOAYVKJ – WiFi Security Alarm System K
+ it-Wireless 120db Loud Weatherpr
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0HCYXFSN4@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261231T101200Z
 DTEND:20261231T102700Z
 SUMMARY:Goes live: Mangoin – 49"x16" Electric Warming Mat for Food Extr
  a Large Heating Wa
-DESCRIPTION:10% CC · 696 places left · ASIN B0HCYXFSN4\nProduct: https:
+DESCRIPTION:10% CC · 195 places left · ASIN B0HCYXFSN4\nProduct: https:
  //www.amazon.com/dp/B0HCYXFSN4
 URL:https://www.amazon.com/dp/B0HCYXFSN4
 BEGIN:VALARM
@@ -127,76 +110,25 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0HVJYQY2T@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T032100Z
-DTEND:20261225T033600Z
-SUMMARY:Goes live: SWIPESMITH – 4Qt/40Kpa Canister Vacuum for Home\, Cl
- eaner with Floor Brush
-DESCRIPTION:10% CC · 775 places left · ASIN B0HVJYQY2T\nProduct: https:
- //www.amazon.com/dp/B0HVJYQY2T
-URL:https://www.amazon.com/dp/B0HVJYQY2T
+UID:B0F32MYV1J@mirkojax-campaigns
+DTSTAMP:20261225T123156Z
+DTSTART:20270102T080000Z
+DTEND:20270102T081500Z
+SUMMARY:Goes live: Golden Cudgel – Insulated Ice Bucket\, 3L Double Wal
+ l Stainless Steel Ice Buc
+DESCRIPTION:10% CC · 589 places left · ASIN B0F32MYV1J\nProduct: https:
+ //www.amazon.com/dp/B0F32MYV1J
+URL:https://www.amazon.com/dp/B0F32MYV1J
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: SWIPESMITH – 4Qt/40Kpa Canister Vacuum
-  for Home\, Cleaner with Floor Brush
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HRTY2MYM@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T071500Z
-DTEND:20261225T073000Z
-SUMMARY:Goes live: Mopchnic – Mopchnic Bluetooth Headset\, Wireless Hea
- dset with AI Noise-C
-DESCRIPTION:10% CC · 0 places left · ASIN B0HRTY2MYM\nProduct: https://
- www.amazon.com/dp/B0HRTY2MYM
-URL:https://www.amazon.com/dp/B0HRTY2MYM
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Mopchnic – Mopchnic Bluetooth Headset\
- , Wireless Headset with AI Noise-C
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0GK8SBF8M@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T073300Z
-DTEND:20261225T074800Z
-SUMMARY:Goes live: ADOREJOY – Oversized Tshirts for Men Short Sleeve Vi
- ntage Washed Basic 
-DESCRIPTION:12% CC · 726 places left · ASIN B0GK8SBF8M\nProduct: https:
- //www.amazon.com/dp/B0GK8SBF8M
-URL:https://www.amazon.com/dp/B0GK8SBF8M
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: ADOREJOY – Oversized Tshirts for Men S
- hort Sleeve Vintage Washed Basic 
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HHMM5896@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
-DTSTART:20261225T073300Z
-DTEND:20261225T074800Z
-SUMMARY:Goes live: ADOREJOY – Oversized Tshirts for Men Short Sleeve Vi
- ntage Washed Basic 
-DESCRIPTION:12% CC · 726 places left · ASIN B0HHMM5896\nProduct: https:
- //www.amazon.com/dp/B0HHMM5896
-URL:https://www.amazon.com/dp/B0HHMM5896
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: ADOREJOY – Oversized Tshirts for Men S
- hort Sleeve Vintage Washed Basic 
+DESCRIPTION:In 5 min: Goes live: Golden Cudgel – Insulated Ice Bucket\,
+  3L Double Wall Stainless Steel Ice Buc
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0FSK15B5L@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261226T063700Z
 DTEND:20261226T065200Z
 SUMMARY:Goes live: OQTIQ – Phone Mount for Jeep Wrangler JL 2018-2023 &
@@ -213,12 +145,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0DWXL2J5W@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20261229T032200Z
 DTEND:20261229T033700Z
 SUMMARY:Goes live: MaoGoLan – MaoGoLan 8 Bulk Stuffed Animals Woodland 
  Animals Soft Toys S
-DESCRIPTION:10% CC · 754 places left · ASIN B0DWXL2J5W\nProduct: https:
+DESCRIPTION:10% CC · 753 places left · ASIN B0DWXL2J5W\nProduct: https:
  //www.amazon.com/dp/B0DWXL2J5W
 URL:https://www.amazon.com/dp/B0DWXL2J5W
 BEGIN:VALARM
@@ -230,12 +162,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261224T123154Z
+DTSTAMP:20261225T123156Z
 DTSTART:20270101T080000Z
 DTEND:20270101T081500Z
 SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
  olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 1806 places left · ASIN B07ZL35661\nProduct: https
+DESCRIPTION:10% CC · 1552 places left · ASIN B07ZL35661\nProduct: https
  ://www.amazon.com/dp/B07ZL35661
 URL:https://www.amazon.com/dp/B07ZL35661
 BEGIN:VALARM
