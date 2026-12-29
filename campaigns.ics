@@ -8,64 +8,30 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B0GWHFBSG1@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
-DTSTART:20261229T034700Z
-DTEND:20261229T040200Z
-SUMMARY:Goes live: HOAYVKJ – WiFi Security Alarm System Kit-Wireless 12
- 0db Loud Weatherpr
-DESCRIPTION:10% CC · 0 places left · ASIN B0GWHFBSG1\nProduct: https://
- www.amazon.com/dp/B0GWHFBSG1
-URL:https://www.amazon.com/dp/B0GWHFBSG1
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: HOAYVKJ – WiFi Security Alarm System K
- it-Wireless 120db Loud Weatherpr
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0GFSBRKY8@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
+DTSTAMP:20261229T123147Z
 DTSTART:20261231T080000Z
 DTEND:20261231T081500Z
-SUMMARY:Goes live: UUMIAER – UUMIAER Mens Athletic Gym Shorts 7" Ultra-
- Light Quick Dry Wo
+SUMMARY:Goes live: UUMIAER – UUMIAER Men Athletic Gym Shorts 7"/5" Ultr
+ a-Light Quick Dry 
 DESCRIPTION:25% CC · 0 places left · ASIN B0GFSBRKY8\nProduct: https://
  www.amazon.com/dp/B0GFSBRKY8
 URL:https://www.amazon.com/dp/B0GFSBRKY8
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: UUMIAER – UUMIAER Mens Athletic Gym Sh
- orts 7" Ultra-Light Quick Dry Wo
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0HCYXFSN4@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
-DTSTART:20261231T101200Z
-DTEND:20261231T102700Z
-SUMMARY:Goes live: Mangoin – 49"x16" Electric Warming Mat for Food Extr
- a Large Heating Wa
-DESCRIPTION:10% CC · 0 places left · ASIN B0HCYXFSN4\nProduct: https://
- www.amazon.com/dp/B0HCYXFSN4
-URL:https://www.amazon.com/dp/B0HCYXFSN4
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Mangoin – 49"x16" Electric Warming Mat
-  for Food Extra Large Heating Wa
+DESCRIPTION:In 5 min: Goes live: UUMIAER – UUMIAER Men Athletic Gym Sho
+ rts 7"/5" Ultra-Light Quick Dry 
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0F32MYV1J@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
+DTSTAMP:20261229T123147Z
 DTSTART:20270102T080000Z
 DTEND:20270102T081500Z
 SUMMARY:Goes live: Golden Cudgel – Insulated Ice Bucket\, 3L Double Wal
  l Stainless Steel Ice Buc
-DESCRIPTION:10% CC · 3 places left · ASIN B0F32MYV1J\nProduct: https://
+DESCRIPTION:10% CC · 0 places left · ASIN B0F32MYV1J\nProduct: https://
  www.amazon.com/dp/B0F32MYV1J
 URL:https://www.amazon.com/dp/B0F32MYV1J
 BEGIN:VALARM
@@ -76,31 +42,99 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0DWXL2J5W@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
-DTSTART:20261229T032200Z
-DTEND:20261229T033700Z
-SUMMARY:Goes live: MaoGoLan – MaoGoLan 8 Bulk Stuffed Animals Woodland 
- Animals Soft Toys S
-DESCRIPTION:10% CC · 752 places left · ASIN B0DWXL2J5W\nProduct: https:
- //www.amazon.com/dp/B0DWXL2J5W
-URL:https://www.amazon.com/dp/B0DWXL2J5W
+UID:B0HCZQDM26@mirkojax-campaigns
+DTSTAMP:20261229T123147Z
+DTSTART:20270105T052000Z
+DTEND:20270105T053500Z
+SUMMARY:Goes live: COMJOLIX – 40000mAh Battery Operated Wall Sconce Set
+  of 2\, Gold\, 24in\, 
+DESCRIPTION:20% CC · 404 places left · ASIN B0HCZQDM26\nProduct: https:
+ //www.amazon.com/dp/B0HCZQDM26
+URL:https://www.amazon.com/dp/B0HCZQDM26
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: MaoGoLan – MaoGoLan 8 Bulk Stuffed Ani
- mals Woodland Animals Soft Toys S
+DESCRIPTION:In 5 min: Goes live: COMJOLIX – 40000mAh Battery Operated W
+ all Sconce Set of 2\, Gold\, 24in\, 
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0DPQ849BZ@mirkojax-campaigns
+DTSTAMP:20261229T123147Z
+DTSTART:20261231T022600Z
+DTEND:20261231T024100Z
+SUMMARY:Goes live: goodjob – Diamond Sharpening Stone\, Extra Large 3
+ ‑Sided Grit 400/600/1
+DESCRIPTION:20% CC · 790 places left · ASIN B0DPQ849BZ\nProduct: https:
+ //www.amazon.com/dp/B0DPQ849BZ
+URL:https://www.amazon.com/dp/B0DPQ849BZ
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: goodjob – Diamond Sharpening Stone\, E
+ xtra Large 3‑Sided Grit 400/600/1
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B09GV5322M@mirkojax-campaigns
+DTSTAMP:20261229T123147Z
+DTSTART:20261231T030800Z
+DTEND:20261231T032300Z
+SUMMARY:Goes live: goodjob – Complete Knife Sharpening Stone Kit\, Doub
+ le-Sided Grit400/10
+DESCRIPTION:18% CC · 788 places left · ASIN B09GV5322M\nProduct: https:
+ //www.amazon.com/dp/B09GV5322M
+URL:https://www.amazon.com/dp/B09GV5322M
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: goodjob – Complete Knife Sharpening St
+ one Kit\, Double-Sided Grit400/10
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0HHXHBSWL@mirkojax-campaigns
+DTSTAMP:20261229T123147Z
+DTSTART:20261231T093700Z
+DTEND:20261231T095200Z
+SUMMARY:Goes live: See more JASGOOD products – JASGOOD 5 Pack Mens Tact
+ ical Belt Stretch Canvas Web Belt wi
+DESCRIPTION:12% CC · 501 places left · ASIN B0HHXHBSWL\nProduct: https:
+ //www.amazon.com/dp/B0HHXHBSWL
+URL:https://www.amazon.com/dp/B0HHXHBSWL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: See more JASGOOD products – JASGOOD 5 
+ Pack Mens Tactical Belt Stretch Canvas Web Belt wi
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0CBPFKF4X@mirkojax-campaigns
+DTSTAMP:20261229T123147Z
+DTSTART:20261231T105300Z
+DTEND:20261231T110800Z
+SUMMARY:Goes live: Beltroad – BELTROAD Braided Leather Belt for Men Cas
+ ual Jeans Golf Men'
+DESCRIPTION:10% CC · 749 places left · ASIN B0CBPFKF4X\nProduct: https:
+ //www.amazon.com/dp/B0CBPFKF4X
+URL:https://www.amazon.com/dp/B0CBPFKF4X
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Beltroad – BELTROAD Braided Leather Be
+ lt for Men Casual Jeans Golf Men'
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261228T123152Z
+DTSTAMP:20261229T123147Z
 DTSTART:20270101T080000Z
 DTEND:20270101T081500Z
 SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
  olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 1071 places left · ASIN B07ZL35661\nProduct: https
- ://www.amazon.com/dp/B07ZL35661
+DESCRIPTION:10% CC · 930 places left · ASIN B07ZL35661\nProduct: https:
+ //www.amazon.com/dp/B07ZL35661
 URL:https://www.amazon.com/dp/B07ZL35661
 BEGIN:VALARM
 ACTION:DISPLAY
