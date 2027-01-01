@@ -8,59 +8,8 @@ X-WR-TIMEZONE:America/New_York
 REFRESH-INTERVAL;VALUE=DURATION:PT1H
 X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
-UID:B08JTW2ZCP@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270101T080000Z
-DTEND:20270101T081500Z
-SUMMARY:Goes live: Mounting Dream – Mounting Dream Full Motion TV Wall 
- Mount for 42-90 Inch TV u
-DESCRIPTION:10% CC · 0 places left · ASIN B08JTW2ZCP\nProduct: https://
- www.amazon.com/dp/B08JTW2ZCP
-URL:https://www.amazon.com/dp/B08JTW2ZCP
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Mounting Dream – Mounting Dream Full M
- otion TV Wall Mount for 42-90 Inch TV u
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0FLD34B7C@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270102T041600Z
-DTEND:20270102T043100Z
-SUMMARY:Goes live: ATTCL – ATTCL Polarized Fit Over Sunglasses Men Wome
- n UV400 Driving 
-DESCRIPTION:20% CC · 775 places left · ASIN B0FLD34B7C\nProduct: https:
- //www.amazon.com/dp/B0FLD34B7C
-URL:https://www.amazon.com/dp/B0FLD34B7C
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: ATTCL – ATTCL Polarized Fit Over Sungl
- asses Men Women UV400 Driving 
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:B0F32MYV1J@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270102T080000Z
-DTEND:20270102T081500Z
-SUMMARY:Goes live: Golden Cudgel – Insulated Ice Bucket\, 3L Double Wal
- l Stainless Steel Ice Buc
-DESCRIPTION:10% CC · 0 places left · ASIN B0F32MYV1J\nProduct: https://
- www.amazon.com/dp/B0F32MYV1J
-URL:https://www.amazon.com/dp/B0F32MYV1J
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Golden Cudgel – Insulated Ice Bucket\,
-  3L Double Wall Stainless Steel Ice Buc
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0HCZQDM26@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270105T052000Z
 DTEND:20270105T053500Z
 SUMMARY:Goes live: COMJOLIX – 40000mAh Battery Operated Wall Sconce Set
@@ -77,12 +26,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H6FGGY5H@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270105T093800Z
 DTEND:20270105T095300Z
 SUMMARY:Goes live: AVID POWER – AVID POWER Wood Router Tool 800W 6.5 Am
  p 1.25 HP Compact Rou
-DESCRIPTION:20% CC · 726 places left · ASIN B0H6FGGY5H\nProduct: https:
+DESCRIPTION:20% CC · 725 places left · ASIN B0H6FGGY5H\nProduct: https:
  //www.amazon.com/dp/B0H6FGGY5H
 URL:https://www.amazon.com/dp/B0H6FGGY5H
 BEGIN:VALARM
@@ -94,12 +43,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0GYNNVR5P@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270106T030200Z
 DTEND:20270106T031700Z
 SUMMARY:Goes live: ARCCAPTAIN – ARCCAPTAIN Cordless Impact Wrench 996Ft
  -lbs(1350N.m)\, 1/2 In
-DESCRIPTION:12% CC · 736 places left · ASIN B0GYNNVR5P\nProduct: https:
+DESCRIPTION:12% CC · 729 places left · ASIN B0GYNNVR5P\nProduct: https:
  //www.amazon.com/dp/B0GYNNVR5P
 URL:https://www.amazon.com/dp/B0GYNNVR5P
 BEGIN:VALARM
@@ -111,12 +60,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HJ8QPM74@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270106T064500Z
 DTEND:20270106T070000Z
 SUMMARY:Goes live: Holumany – 350pack Reusable Ice Cubes\,Refreezable I
  ce Cube for Coolers
-DESCRIPTION:10% CC · 795 places left · ASIN B0HJ8QPM74\nProduct: https:
+DESCRIPTION:10% CC · 783 places left · ASIN B0HJ8QPM74\nProduct: https:
  //www.amazon.com/dp/B0HJ8QPM74
 URL:https://www.amazon.com/dp/B0HJ8QPM74
 BEGIN:VALARM
@@ -128,12 +77,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0FG7PCZKJ@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270106T072600Z
 DTEND:20270106T074100Z
 SUMMARY:Goes live: CAHAYA – CAHAYA Acoustic Guitar Beginner Set - 41" F
  ull Size Spruce T
-DESCRIPTION:10% CC · 762 places left · ASIN B0FG7PCZKJ\nProduct: https:
+DESCRIPTION:10% CC · 757 places left · ASIN B0FG7PCZKJ\nProduct: https:
  //www.amazon.com/dp/B0FG7PCZKJ
 URL:https://www.amazon.com/dp/B0FG7PCZKJ
 BEGIN:VALARM
@@ -145,12 +94,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HQ3PWBJL@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270107T020700Z
 DTEND:20270107T022200Z
 SUMMARY:Goes live: Layoeum – Titanium Cutting Boards for Kitchen，Pure
   Titanium Chopping B
-DESCRIPTION:10% CC · 789 places left · ASIN B0HQ3PWBJL\nProduct: https:
+DESCRIPTION:10% CC · 772 places left · ASIN B0HQ3PWBJL\nProduct: https:
  //www.amazon.com/dp/B0HQ3PWBJL
 URL:https://www.amazon.com/dp/B0HQ3PWBJL
 BEGIN:VALARM
@@ -162,12 +111,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0H8D17HTQ@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270107T030600Z
 DTEND:20270107T032100Z
 SUMMARY:Goes live: Daran – Portable Power Station 500W\, 288Wh LiFePO4 
  Solar Generator w
-DESCRIPTION:10% CC · 762 places left · ASIN B0H8D17HTQ\nProduct: https:
+DESCRIPTION:10% CC · 713 places left · ASIN B0H8D17HTQ\nProduct: https:
  //www.amazon.com/dp/B0H8D17HTQ
 URL:https://www.amazon.com/dp/B0H8D17HTQ
 BEGIN:VALARM
@@ -179,13 +128,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HJV2M4GF@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270107T032700Z
 DTEND:20270107T034200Z
 SUMMARY:Goes live: Wapina – 16" Laptop Screen Extender\, 1200P FHD+ 16:
  10 Portable Triple
-DESCRIPTION:10% CC · 411 places left · ASIN B0HJV2M4GF\nProduct: https:
- //www.amazon.com/dp/B0HJV2M4GF
+DESCRIPTION:10% CC · 0 places left · ASIN B0HJV2M4GF\nProduct: https://
+ www.amazon.com/dp/B0HJV2M4GF
 URL:https://www.amazon.com/dp/B0HJV2M4GF
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -196,12 +145,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0FPX84855@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270107T064700Z
 DTEND:20270107T070200Z
 SUMMARY:Goes live: Vamtac – Vamtac Rhinestone Hoodies Men Oversized Hoo
  ded Sweatshirts F
-DESCRIPTION:10% CC · 787 places left · ASIN B0FPX84855\nProduct: https:
+DESCRIPTION:10% CC · 762 places left · ASIN B0FPX84855\nProduct: https:
  //www.amazon.com/dp/B0FPX84855
 URL:https://www.amazon.com/dp/B0FPX84855
 BEGIN:VALARM
@@ -212,30 +161,47 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0GWHFBSG1@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270107T093200Z
-DTEND:20270107T094700Z
-SUMMARY:Goes live: HOAYVKJ – WiFi Security Alarm System Kit-Wireless 12
- 0db Loud Weatherpr
-DESCRIPTION:15% CC · 670 places left · ASIN B0GWHFBSG1\nProduct: https:
- //www.amazon.com/dp/B0GWHFBSG1
-URL:https://www.amazon.com/dp/B0GWHFBSG1
+UID:B0HRNS43L3@mirkojax-campaigns
+DTSTAMP:20270101T123154Z
+DTSTART:20270108T064400Z
+DTEND:20270108T065900Z
+SUMMARY:Goes live: torras – TORRAS FlashEye Pro 60W All-in-One AVS Char
+ ger for iPhone 18
+DESCRIPTION:10% CC · 739 places left · ASIN B0HRNS43L3\nProduct: https:
+ //www.amazon.com/dp/B0HRNS43L3
+URL:https://www.amazon.com/dp/B0HRNS43L3
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: HOAYVKJ – WiFi Security Alarm System K
- it-Wireless 120db Loud Weatherpr
+DESCRIPTION:In 5 min: Goes live: torras – TORRAS FlashEye Pro 60W All-i
+ n-One AVS Charger for iPhone 18
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:B0F32MYV1J@mirkojax-campaigns
+DTSTAMP:20270101T123154Z
+DTSTART:20270102T080000Z
+DTEND:20270102T081500Z
+SUMMARY:Goes live: Golden Cudgel – Insulated Ice Bucket\, 3L Double Wal
+ l Stainless Steel Ice Buc
+DESCRIPTION:10% CC · 0 places left · ASIN B0F32MYV1J\nProduct: https://
+ www.amazon.com/dp/B0F32MYV1J
+URL:https://www.amazon.com/dp/B0F32MYV1J
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: Golden Cudgel – Insulated Ice Bucket\,
+  3L Double Wall Stainless Steel Ice Buc
 TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HDQ1Y27P@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270102T091500Z
 DTEND:20270102T093000Z
 SUMMARY:Goes live: Seesii – SEESII Drywall Knives Set with 12 in 1 Scra
  per & Spackle Kni
-DESCRIPTION:10% CC · 599 places left · ASIN B0HDQ1Y27P\nProduct: https:
+DESCRIPTION:10% CC · 597 places left · ASIN B0HDQ1Y27P\nProduct: https:
  //www.amazon.com/dp/B0HDQ1Y27P
 URL:https://www.amazon.com/dp/B0HDQ1Y27P
 BEGIN:VALARM
@@ -247,7 +213,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HCJZF1H4@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270102T180600Z
 DTEND:20270102T182100Z
 SUMMARY:Goes live: ASNOKNAE – Strap On Vibrator\, Vibrating Strap-On Ha
@@ -264,12 +230,12 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:B0HMGQG9SR@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270106T030600Z
 DTEND:20270106T032100Z
 SUMMARY:Goes live: ARCCAPTAIN – ARCCAPTAIN 3/4" Cordless Impact Wrench\
  , 2300N.m (1696Ft-lbs)
-DESCRIPTION:10% CC · 744 places left · ASIN B0HMGQG9SR\nProduct: https:
+DESCRIPTION:10% CC · 739 places left · ASIN B0HMGQG9SR\nProduct: https:
  //www.amazon.com/dp/B0HMGQG9SR
 URL:https://www.amazon.com/dp/B0HMGQG9SR
 BEGIN:VALARM
@@ -280,30 +246,13 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B0HHXHBSWL@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270101T030500Z
-DTEND:20270101T032000Z
-SUMMARY:Goes live: See more JASGOOD products – JASGOOD 5 Pack Mens Tact
- ical Belt Stretch Canvas Web Belt wi
-DESCRIPTION:12% CC · 492 places left · ASIN B0HHXHBSWL\nProduct: https:
- //www.amazon.com/dp/B0HHXHBSWL
-URL:https://www.amazon.com/dp/B0HHXHBSWL
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: See more JASGOOD products – JASGOOD 5 
- Pack Mens Tactical Belt Stretch Canvas Web Belt wi
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0CBPFKF4X@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270101T070200Z
-DTEND:20270101T071700Z
+DTSTAMP:20270101T123154Z
+DTSTART:20270102T030200Z
+DTEND:20270102T031700Z
 SUMMARY:Goes live: Beltroad – BELTROAD Braided Leather Belt for Men Cas
  ual Jeans Golf Men'
-DESCRIPTION:15% CC · 751 places left · ASIN B0CBPFKF4X\nProduct: https:
+DESCRIPTION:15% CC · 750 places left · ASIN B0CBPFKF4X\nProduct: https:
  //www.amazon.com/dp/B0CBPFKF4X
 URL:https://www.amazon.com/dp/B0CBPFKF4X
 BEGIN:VALARM
@@ -314,30 +263,13 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:B07ZL35661@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
-DTSTART:20270101T080000Z
-DTEND:20270101T081500Z
-SUMMARY:Goes live: Ultima Replenisher – Ultima Replenisher Daily Electr
- olyte Powder Drink Mix\, 90-Se
-DESCRIPTION:10% CC · 843 places left · ASIN B07ZL35661\nProduct: https:
- //www.amazon.com/dp/B07ZL35661
-URL:https://www.amazon.com/dp/B07ZL35661
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:In 5 min: Goes live: Ultima Replenisher – Ultima Replenishe
- r Daily Electrolyte Powder Drink Mix\, 90-Se
-TRIGGER:-PT5M
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:B0DHS4WTVC@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270106T023400Z
 DTEND:20270106T024900Z
 SUMMARY:Goes live: VONMELLI – VONMELLI Western Cowboy Belt for Men Embo
  ssed Leather Belt M
-DESCRIPTION:12% CC · 656 places left · ASIN B0DHS4WTVC\nProduct: https:
+DESCRIPTION:12% CC · 642 places left · ASIN B0DHS4WTVC\nProduct: https:
  //www.amazon.com/dp/B0DHS4WTVC
 URL:https://www.amazon.com/dp/B0DHS4WTVC
 BEGIN:VALARM
@@ -348,13 +280,30 @@ TRIGGER:-PT5M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:B0HHXHBSWL@mirkojax-campaigns
+DTSTAMP:20270101T123154Z
+DTSTART:20270106T030400Z
+DTEND:20270106T031900Z
+SUMMARY:Goes live: See more JASGOOD products – JASGOOD 5 Pack Mens Tact
+ ical Belt Stretch Canvas Web Belt wi
+DESCRIPTION:10% CC · 520 places left · ASIN B0HHXHBSWL\nProduct: https:
+ //www.amazon.com/dp/B0HHXHBSWL
+URL:https://www.amazon.com/dp/B0HHXHBSWL
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 5 min: Goes live: See more JASGOOD products – JASGOOD 5 
+ Pack Mens Tactical Belt Stretch Canvas Web Belt wi
+TRIGGER:-PT5M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:B0FK53HJB6@mirkojax-campaigns
-DTSTAMP:20261231T123150Z
+DTSTAMP:20270101T123154Z
 DTSTART:20270107T064700Z
 DTEND:20270107T070200Z
 SUMMARY:Goes live: Vamtac – Vamtac Weiner Dog Hoodies Mens Oversized Ho
  odie Pullover Hoo
-DESCRIPTION:10% CC · 787 places left · ASIN B0FK53HJB6\nProduct: https:
+DESCRIPTION:10% CC · 762 places left · ASIN B0FK53HJB6\nProduct: https:
  //www.amazon.com/dp/B0FK53HJB6
 URL:https://www.amazon.com/dp/B0FK53HJB6
 BEGIN:VALARM
